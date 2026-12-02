@@ -107,20 +107,28 @@ worklist reconciles your bank account and keeps your revenue reports up to date.
 
 ## Who worklist is for
 
-- [DME and HME suppliers](https://worklist.health/for/dme-hme-suppliers/): denials, appeals and records requests, inside Brightree.
-- [Billing and RCM companies](https://worklist.health/for/billing-companies/): one worklist across every client you serve.
-- [Physician groups and specialty practices](https://worklist.health/for/physician-groups/): intake, eligibility and prior authorization before the visit.
-- [Digital health companies](https://worklist.health/for/digital-health/): a billing system of record, built as workflows.
-- [Home health and labs](https://worklist.health/for/home-health-and-labs/): orders, eligibility and follow-up at volume.
+worklist works for every kind of healthcare company, on any billing system or EMR. It builds the connection to the systems you use.
+
+- [Ambulatory surgery centers](https://worklist.health/for/ambulatory-surgery-centers/)
+- [Behavioral health](https://worklist.health/for/behavioral-health/)
+- [Hospitals and health systems](https://worklist.health/for/hospitals-and-health-systems/)
+- [Labs and imaging centers](https://worklist.health/for/labs-and-imaging/)
+- [Medical equipment, pharmacy and infusion](https://worklist.health/for/medical-equipment-pharmacy-infusion/)
+- [Physician groups, specialty practices and urgent care](https://worklist.health/for/physician-groups/)
+- [Post-acute care](https://worklist.health/for/post-acute-care/)
+- [Therapy practices](https://worklist.health/for/therapy-practices/)
+- [Billing and RCM companies](https://worklist.health/for/billing-companies/)
+- [Digital health companies](https://worklist.health/for/digital-health/)
 
 ## Pricing
 
-worklist charges for what it works, with no seats and no minimums. Prices drop with volume.
+worklist charges for the work it does, with no seats. You pay with prepaid credit, and each piece of work takes its price from your balance.
 
 | What | Price |
 |---|---|
-| A claim worked in a month | $1.00, down to $0.50 |
-| An appeal sent to a payer | $5.00, down to $3.50 |
+| A claim worked | $1 |
+| An appeal filed | $5 |
+| An intake order | $1 |
 
 <a href="https://worklist.health/pricing/"><img src="button-see-pricing.png" alt="See pricing" height="44"></a>
 
